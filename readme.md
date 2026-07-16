@@ -4,7 +4,7 @@ A minimal HTTP server with good developer-experience and performance, for Node a
 
 ## Features
 
-- **Familar**: it works pretty similarly to [Express](https://expressjs.com), with influences from [Hono](https://hono.dev).
+- **Familiar**: it works pretty similarly to [Express](https://expressjs.com), with influences from [Hono](https://hono.dev).
 - **Lightweight**: zero third-party dependencies are used, though I haven't written a multipart form data parser yet, so you'll need a middleware for that.
 - **Adaptable**: built-in adapters for Node and the Edge are provided, but others can be written quickly for any runtime.
 - **Performant**: unless you have a very large number of routes (the router is not a trie, yet) performance will be very good.

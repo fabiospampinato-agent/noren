@@ -88,7 +88,7 @@ describe ( 'Router', it => {
 
   });
 
-  it ( 'supports named paramenter with custsom regex', async t => {
+  it ( 'supports named parameter with custom regex', async t => {
 
     await test ( t, app, '/re-params/John/123', {}, { json: { name: 'John', section: '123' } } );
     await test ( t, app, '/re-params/John/Alpha', {}, { statusCode: 404 } );
